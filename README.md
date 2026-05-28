@@ -1,4 +1,26 @@
 # 🚀 Sravan Kumar AWS 3-Tier Architecture Project
+
+## 📌 Project Overview
+
+This project demonstrates a highly available and scalable AWS 3-Tier Architecture using core AWS cloud services.
+
+The infrastructure is designed using:
+- Frontend Layer
+- Application Layer
+- Database Layer
+
+with secure networking and scalable cloud architecture.
+
+---
+
+# 🏗️ AWS Services Used
+
+## Frontend Layer
+- Amazon S3
+- Amazon CloudFront
+
+## Application Layer
+- EC2 Instances
 - Auto Scaling Group
 - Application Load Balancer
 
@@ -56,5 +78,5 @@ Available inside:
 
 # 👨‍💻 Author
 
-Sravan Kumar
+Sravan Kumar  
 DevOps & AWS 
